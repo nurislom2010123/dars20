@@ -1,0 +1,107 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.container {
+    width: 1080px;
+    margin: 0 auto;
+}
+
+.wrapper {
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+ul {
+    display: flex;
+    gap: 140px;
+    padding-top: 10px;
+}
+
+.qqqq {
+    width: 100px;
+}
+.url{
+    border: 1px solid #ff7a50;
+    border-radius: 10px;
+    background-color: #ff7a50;
+    width: 130px;
+    height: 40px;
+    color: white;
+    margin-top: 70px;
+}
+.rasim{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+}
+.pas{
+    margin-top:200px;
+}
+.shov{
+    border: 1px solid #ff7a50;
+    border-radius: 10px;
+    background-color: #ff7a50;
+    color: white;
+    width: 130px;
+    height: 40px;
+    margin-top: 150px;
+}
+.boshliq{
+    display: flex;
+    margin-top: 150px;
+}
+.wow{
+    display: flex;
+    margin-top: 100px;
+    justify-content: center;
+    gap: 150px;
+}
+.mars{
+    border: 1px solid #ff7a50;
+    background-color: #ff7a50;
+    border-radius: 30px;
+    justify-content: end;
+    margin-left: -150px;
+    width: 120px;
+    height: 50px;
+    
+    
+}
+.men{
+    margin-left: 350px;
+    width: 800px;
+    height: 80px;
+    border: 1px solid white;
+    border-radius: 50px;
+    margin-top: 50px;
+}
+.vvvv{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+.nimadir{
+width: 700px;
+height: 70px;
+margin-top: 50px;
+margin-left: 450px;
+border: 1px solid #ff7a50;
+border-radius: 40px;
+
+}
+.new{
+border: 1px solid #ff7a50;
+border-radius: 10px;
+width: 130px;
+height: 40px;
+margin-left: -150px;
+background-color: #ff7a50;
+color: white;
+}
